@@ -272,6 +272,14 @@ window.BOOKMARKS = [
         desc: '提供 KMS 激活服务地址与相关说明，用于 Windows 与 Office 批量授权版本的激活。'
       },
       {
+        name: 'JetBrains 激活',
+        abbr: 'JB',
+        url: 'https://3.jetbra.in/',
+        domain: '3.jetbra.in',
+        tags: 'JetBrains 激活 IDEA PyCharm WebStorm 激活码 许可证 破解',
+        desc: '汇总 JetBrains 系列 IDE 的激活方式与相关资源，使用前请自行评估来源与安全风险。'
+      },
+      {
         name: '喵喵加速器 免费服务器',
         abbr: 'MM',
         url: 'https://www.freeclash.top/ui/free_clash',
