@@ -270,6 +270,22 @@ window.BOOKMARKS = [
         domain: 'kms.cx',
         tags: 'KMS 激活 Office Windows 密钥 激活服务器 批量授权',
         desc: '提供 KMS 激活服务地址与相关说明，用于 Windows 与 Office 批量授权版本的激活。'
+      },
+      {
+        name: '喵喵加速器 免费服务器',
+        abbr: 'MM',
+        url: 'https://www.freeclash.top/ui/free_clash',
+        domain: 'freeclash.top',
+        tags: '喵喵加速器 Clash 免费服务器 免费节点 订阅 代理 配置',
+        desc: '提供免费 Clash 订阅与服务器节点列表，可复制订阅链接导入 Clash 等客户端使用。'
+      },
+      {
+        name: '免费节点',
+        abbr: 'GH',
+        url: 'https://github.com/zhangkaiitugithub/passcro',
+        domain: 'github.com',
+        tags: '免费节点 Clash 订阅 GitHub 仓库 配置文件 节点分享',
+        desc: 'GitHub 上持续更新的免费节点订阅仓库，提供 Clash 配置与订阅链接，使用前请自行评估节点来源与安全风险。'
       }
     ]
   }
